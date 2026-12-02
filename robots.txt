@@ -1,0 +1,28 @@
+# Speed To Scale Ops
+# Search engines and AI assistants are welcome to read and cite this site.
+
+User-agent: *
+Allow: /
+Disallow: /content/
+Disallow: /tools/
+
+# AI search and assistant crawlers (allowed explicitly so nobody has to guess)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: CCBot
+Allow: /
+Disallow: /content/
+Disallow: /tools/
+
+Sitemap: https://speedtoscaleops.com/sitemap.xml
