@@ -283,27 +283,33 @@
   <!-- CASE STUDIES -->
   <section id="cases" class="cases">
     <h2>Watch us solve real jobs</h2>
-    <p class="cases-lede">Walkthroughs of real briefs — how we'd wire the system, step by step. First batch is in production.</p>
-    <div class="carousel" tabindex="0">
-      <article class="cs-card tilt-l">
-        <div class="cs-frame"><span class="play">&#9654;</span></div>
-        <p class="ex-label">Case study 01</p>
-        <p>Coaching business, 80 leads a month, next-day follow-up. The rebuild, drawn out.</p>
-        <p class="cs-soon">Coming soon</p>
-      </article>
-      <article class="cs-card tilt-r">
-        <div class="cs-frame"><span class="play">&#9654;</span></div>
-        <p class="ex-label">Case study 02</p>
-        <p>Home-services firm losing weekend enquiries. Same-day booking, wired in.</p>
-        <p class="cs-soon">Coming soon</p>
-      </article>
-      <article class="cs-card tilt-l">
-        <div class="cs-frame"><span class="play">&#9654;</span></div>
-        <p class="ex-label">Case study 03</p>
-        <p>Clinic with no-show problems. Reminders and pre-call briefs, end to end.</p>
-        <p class="cs-soon">Coming soon</p>
-      </article>
-    </div>
+    <p class="cases-lede">Walkthroughs of real briefs — how we wire the system, step by step.</p>
+    <style>
+      /* Scoped: featured case study (keeps style.css untouched) */
+      .cs-feature {
+        display: grid; grid-template-columns: 3fr 2fr;
+        background: var(--card); border: 1.5px solid var(--ink);
+        box-shadow: var(--shadow); max-width: 920px;
+      }
+      .cs-feature video { width: 100%; height: 100%; display: block; object-fit: cover; background: var(--ink); }
+      .cs-detail { padding: 1.4rem 1.5rem 1.5rem; display: flex; flex-direction: column; justify-content: center; }
+      .cs-detail h3 { margin: 0.2rem 0 0.7rem; }
+      .cs-detail > p { font-size: 0.92rem; color: var(--dim); }
+      .cs-detail .cs-soon { margin-top: 1rem; }
+      @media (max-width: 760px) { .cs-feature { grid-template-columns: 1fr; } }
+    </style>
+    <article class="cs-feature">
+      <video controls preload="none" playsinline poster="media/medspa-poster.jpg"
+             aria-label="Case study video: med-spa lead system built in GoHighLevel">
+        <source src="media/medspa-lead-system.mp4" type="video/mp4">
+      </video>
+      <div class="cs-detail">
+        <p class="ex-label">Case study 01 &middot; demo build</p>
+        <h3>Med-spa lead system in GoHighLevel</h3>
+        <p>From enquiry to booked consultation with nobody chasing leads by hand: speed-to-lead replies, qualification and routing, booking and show-up, and follow-up that stops the moment the lead answers. Built end to end on a sample med spa so you can see exactly what you'd get.</p>
+        <p class="cs-soon">More walkthroughs in production</p>
+      </div>
+    </article>
   </section>
 
   <!-- FIT -->
