@@ -1,0 +1,39 @@
+# Speed To Scale Ops
+
+> Speed To Scale Ops is an operations agency. We build the systems that fire the moment a lead arrives: instant reply, qualification, booking, show-up and close. We don't run ads and we don't generate leads. We fix everything that happens after the lead lands in the CRM.
+
+- Who it's for: businesses (B2B or B2C) that already get leads every month and lose too many of them between the form and the sale, through slow follow-up, no-shows or a messy CRM.
+- Main offer, The 5-Minute Pipeline: every new lead hears from you in under a minute, and your team is on the phone with them in under five. Covers speed to lead, qualification and routing, booking and show-up, and pre-call briefs. Add-ons: automated follow-ups, pipeline hygiene, old-lead reactivation, close-friction removal.
+- Support + Knowledge Base: a company knowledge base wired into support intake, so the team stops answering the same question twice. Usually added once the lead pipeline is running.
+- Custom CRM Build: a CRM built around a company's actual sales process, for when off-the-shelf no longer fits.
+- Team: Excellence Dumbiri (fulfilment lead, CRM and GoHighLevel), Akande Benjamin (sales and systems), Oigoga Aba (operations and process).
+- Contact: book a 5-minute call at https://calendar.app.google/YjVYmjU3zbw4j65b9 or email admin@speedtoscaleops.com. Prices are discussed on a call, not published.
+
+## Pages
+
+- [Home](https://speedtoscaleops.com/): what we build, how it works, case-study videos and the team
+- [Blog](https://speedtoscaleops.com/blog/): all guides, grouped by topic
+
+## Guides: Lead conversion
+
+- [Speed to Lead: Why the First 5 Minutes Matter Most](https://speedtoscaleops.com/blog/speed-to-lead/): Speed to lead is the time between a new enquiry and your first real reply. Here's what the research shows, what most businesses get wrong, and how to fix it.
+- [Lead Response Time: 2026 Benchmarks and a Self-Test](https://speedtoscaleops.com/blog/lead-response-time/): What's a good lead response time in 2026? See the benchmarks, then run our self-test to find out how fast your business really replies to new enquiries.
+- [Why Leads Go Cold: 7 Leaks Between Form and Call](https://speedtoscaleops.com/blog/why-leads-go-cold/): Leads going cold before your team talks to them? Here are the seven places most businesses lose good leads, and how to find your biggest leak this week.
+- [Lead Follow-Up Sequence: How Many Touches and When to Stop](https://speedtoscaleops.com/blog/lead-follow-up-sequence/): A 14-day follow-up sequence for inbound leads: timing, channels and messages, plus what the research really says about how many touches it takes.
+- [How to Reduce Sales Call No-Shows: A Show-Up System](https://speedtoscaleops.com/blog/reduce-sales-call-no-shows/): Booked calls ending in an empty Zoom room? A step-by-step show-up system, from booking and reminders to rescuing no-shows within five minutes.
+- [Lead Reactivation: How to Revive Dead Leads in Your CRM](https://speedtoscaleops.com/blog/lead-reactivation/): Your CRM is full of people who enquired and never bought. Here's how to run a lead reactivation campaign: segment, clean, message, and book the ones who reply.
+
+## Guides: AI support
+
+- [AI Customer Support Chatbots: Why They Fail Small Businesses](https://speedtoscaleops.com/blog/ai-support-chatbot-fails/): Why AI support chatbots fail small businesses, what 2026 customer research says, and what to fix before you launch one.
+- [Knowledge Base for AI Support: A Step-by-Step Build](https://speedtoscaleops.com/blog/knowledge-base-for-ai-support/): Your AI support is only as good as the knowledge base behind it. Here's how to build one in seven steps, with an article template both customers and AI can use.
+
+## Guides: CRM
+
+- [Signs You've Outgrown Your CRM (and What to Do Next)](https://speedtoscaleops.com/blog/outgrown-your-crm/): Spreadsheets beside your CRM, duplicate contacts, reports nobody trusts? Nine signs you've outgrown your CRM, and whether to fix, rebuild or replace it.
+- [Custom CRM vs Off-the-Shelf: How to Decide in 2026](https://speedtoscaleops.com/blog/custom-crm-vs-off-the-shelf/): Should you buy a CRM, customise one, or build your own? A plain guide to the three options, what each costs in time and money, and the questions that decide it.
+
+## Optional
+
+- [Full text of every guide](https://speedtoscaleops.com/llms-full.txt): all blog posts in one Markdown file
+- [RSS feed](https://speedtoscaleops.com/blog/feed.xml)
